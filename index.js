@@ -8,7 +8,8 @@ app.use(express.json());
 const JWT_SECRET = "mysecretkey";
 
 // MongoDB connect
-mongoose.connect("mongodb://localhost:27017/auth_demo")
+mongoose.connect("mongodb+srv://amarammmi890_db_user:9nLkLEIFWqSdx6rp@cluster0.6zfauws.mongodb.net/auth_demo")
+
   .then(() => console.log("MongoDB connected"))
   .catch(err => console.log(err));
 
